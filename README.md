@@ -11,7 +11,7 @@ Bachelor's degree in Computer Engineering from Sapienza University of Rome.
   <img src="https://skillicons.dev/icons?i=c,python,java,kotlin,js,html,bash&theme=dark" />
 </p>
 
-Also worked with Assembly (IA-32) and Markdown.
+Also worked with Assembly (IA-32)
 
 ### Tools & Technologies
 
